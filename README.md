@@ -18,9 +18,9 @@ Tiga aplikasi yang saya bangun selama magang di Bakom. Ketiganya bersifat intern
 
 ---
 
-## ⭐ Repository yang Saya Star
+## 🤝 Kontribusi di Repository Lain
 
-- **[Jimsipelaut/sagara-baja-suite](https://github.com/Jimsipelaut/sagara-baja-suite)** — Sistem inventory, POS, invoice, akuntansi & HR untuk toko material, berupa plugin WordPress custom tanpa WooCommerce. Saya berkontribusi sebagai developer pada proyek ini (PHP/WordPress).
+- **[Jimsipelaut/sagara-baja-suite](https://github.com/Jimsipelaut/sagara-baja-suite)** — Sistem inventory, POS, invoice, akuntansi & HR untuk toko material, berupa plugin WordPress custom tanpa WooCommerce. Saya ikut berkontribusi sebagai developer pada proyek ini (PHP/WordPress) — mengerjakan fitur, perbaikan bug, dan pengujian bersama pemilik repo.
 
 ---
 
